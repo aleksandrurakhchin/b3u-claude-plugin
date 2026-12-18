@@ -1,6 +1,6 @@
 # b3u — the b3u.dev grammar compiler in Claude
 
-This plugin connects Claude to [b3u.dev](https://b3u.dev), a service
+This plugin connects Claude to b3u.dev, a service
 that compiles grammars written in SGDL (Source Grammar Definition
 Language) into a generated parser, compiled grammar binaries and
 keyword modules that runtime packages for C++, Python, JavaScript, Rust
@@ -12,8 +12,7 @@ runtimes that read a compiled grammar (SCB: Syntax-Controlled Binary).
 ## What is in this repository
 
 - `.claude-plugin/plugin.json` — the manifest. It points Claude at the
-  remote MCP server `https://mcp.b3u.dev/mcp`. Nothing runs on your
-  machine.
+  remote MCP server at mcp.b3u.dev. Nothing runs on your machine.
 - `skills/sgdl-authoring/SKILL.md` — the SGDL authoring rules: the
   shape of a grammar and the ten mistakes that cost a compile.
 
@@ -47,22 +46,15 @@ active subscription; the health check and the package tools do not.
 The connector keeps a compiled bundle for fifteen minutes so that
 Claude can read it, then deletes it. It keeps your sign-in, encrypted,
 for at most 24 hours. It does not keep your grammar text and does not
-write it to logs. Details: the connector documentation at
-https://b3u.dev/docs/CCS_MCP_Connector.pdf and the privacy policy at
-https://b3u.dev/privacy.
-
-## Installing without the directory
-
-```
-claude mcp add -s user --transport http b3u https://mcp.b3u.dev/mcp
-```
+write it to logs. Details: the connector documentation and the privacy
+policy, both linked from this plugin's listing and from the b3u.dev site.
 
 ## Support and licence
 
 support@b3u.dev. The files in this repository are released under the
 MIT licence (see `LICENSE`); the b3u.dev service and the server behind
-mcp.b3u.dev are governed by the b3u.dev terms of service at
-https://b3u.dev/terms.
+mcp.b3u.dev are governed by the b3u.dev terms of service, linked from
+the listing.
 
 *This README and the skill were written with AI assistance from the
 author's notes; the service, the code and the claims are the author's.*
