@@ -11,7 +11,15 @@
   "homepage": "https://b3u.dev",
   "repository": "https://github.com/aleksandrurakhchin/b3u-claude-plugin",
   "license": "MIT",
-  "keywords": ["grammar", "parser", "compiler", "sgdl", "code-generation", "b3u"],
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "grammar",
+    "parser",
+    "compiler",
+    "sgdl",
+    "code-generation",
+    "b3u"
+  ],
   "documentationUrl": "https://b3u.dev/docs/CCS_MCP_Connector.pdf",
   "supportUrl": "https://b3u.dev",
   "privacyPolicyUrl": "https://b3u.dev/privacy",
