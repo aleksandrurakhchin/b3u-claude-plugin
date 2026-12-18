@@ -121,8 +121,9 @@ optional `langs` subset of cpp/python/js/rust/java). Read individual
 generated files with `b3u_get_artifact`; the member list carries each
 file's sha256. The generated C++ parser sources need the compiler's
 runtime, which b3u.dev does not ship, by design; the per-language
-runtime packages (`b3u_list_packages`, `b3u_get_package_url`) are what
-reads the compiled grammar binaries from your own code.
+SCB API packages (`b3u_list_packages`, `b3u_get_package_url`) are what
+reads the compiled grammar binaries from your own code; the CCS SCB
+User's Guides on b3u.dev/docs show how, one edition per language.
 
 ---
 

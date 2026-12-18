@@ -6,7 +6,8 @@ Language) into a generated parser, compiled grammar binaries and
 keyword modules that runtime packages for C++, Python, JavaScript, Rust
 and Java can read. With it, Claude can validate a grammar you are
 writing, compile it under your b3u.dev account, read the generated
-files into your project and fetch the runtime packages.
+files into your project and fetch the SCB API packages, the per-language
+runtimes that read a compiled grammar (SCB: Syntax-Controlled Binary).
 
 ## What is in this repository
 
@@ -26,7 +27,7 @@ report which account is signed in, validate a grammar (PASS or the
 compiler's diagnostics), compile a grammar under a named unit of your
 account, read one generated file from the result, hand out a
 single-use download link for the whole bundle, and list or link the
-per-language runtime packages.
+per-language SCB API packages.
 
 The plugin sends to b3u.dev only what a tool call carries: the grammar
 text Claude passes, a unit name, a bundle id, a member path, a language
