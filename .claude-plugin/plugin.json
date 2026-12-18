@@ -1,0 +1,25 @@
+{
+  "name": "b3u",
+  "displayName": "b3u.dev grammar compiler",
+  "version": "0.1.0",
+  "description": "Validate and compile SGDL grammars on b3u.dev from inside Claude, read the generated parser sources and compiled grammar binaries, and fetch the per-language runtime packages (C++, Python, JavaScript, Rust, Java). Includes a skill with the SGDL authoring rules.",
+  "author": {
+    "name": "BET THREE LLC",
+    "email": "support@b3u.dev",
+    "url": "https://b3u.dev"
+  },
+  "homepage": "https://b3u.dev",
+  "repository": "https://github.com/aleksandrurakhchin/b3u-claude-plugin",
+  "license": "MIT",
+  "keywords": ["grammar", "parser", "compiler", "sgdl", "code-generation", "b3u"],
+  "documentationUrl": "https://b3u.dev/docs/CCS_MCP_Connector.pdf",
+  "supportUrl": "https://b3u.dev",
+  "privacyPolicyUrl": "https://b3u.dev/privacy",
+  "termsOfServiceUrl": "https://b3u.dev/terms",
+  "mcpServers": {
+    "b3u": {
+      "type": "http",
+      "url": "https://mcp.b3u.dev/mcp"
+    }
+  }
+}
